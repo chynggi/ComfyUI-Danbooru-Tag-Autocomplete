@@ -1,7 +1,7 @@
 {
-  "data_version": "2026.12.14",
+  "data_version": "2026.12.15",
   "profile": "danbooru",
-  "sha256": "1f087dd49f28874d97677ea2f9ff80cf17eb7f96ebb693908aba19522d4dbb90",
-  "size": 2346013,
-  "url": "https://github.com/chynggi/ComfyUI-Danbooru-Tag-Autocomplete/releases/download/data-2026.12.14/tags.bin.gz"
+  "sha256": "565e1377d03cd0fa334c13df8b160eb09654e9909d50d5d1478885a920b5fb8b",
+  "size": 2346387,
+  "url": "https://github.com/chynggi/ComfyUI-Danbooru-Tag-Autocomplete/releases/download/data-2026.12.15/tags.bin.gz"
 }
